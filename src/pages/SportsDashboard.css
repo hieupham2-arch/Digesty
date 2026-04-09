@@ -1,0 +1,199 @@
+/* --- DIGESTY SPORTS REPLICA --- */
+.sports-page-wrapper {
+  background: linear-gradient(180deg, #0cebb8 0%, #f1f5f9 20%, #f1f5f9 80%, #0cebb8 100%);
+  min-height: 100vh;
+  color: #1e293b;
+  font-family: system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+  padding-bottom: 4rem;
+}
+
+.sports-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+  background: transparent;
+  color: white;
+}
+
+.header-brand-logo {
+  font-size: 2rem;
+  font-weight: 900;
+  color: #fff;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+  font-family: 'Montserrat', sans-serif;
+  font-style: italic;
+  letter-spacing: -1px;
+}
+
+.auth-btn {
+  background: white;
+  color: #1e293b;
+  padding: 0.5rem 1.5rem;
+  border-radius: 99px;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+}
+
+.sports-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.sports-banner {
+  text-align: center;
+  margin: 2rem 0;
+}
+.sports-banner h1 {
+  font-size: 3rem;
+  font-weight: 900;
+  font-style: italic;
+  color: #3b0764;
+  margin: 0;
+  text-transform: uppercase;
+  text-shadow: 2px 2px 0px rgba(255,255,255,0.8);
+}
+.sports-banner p { margin-top: 0.25rem; font-weight: 700; color: #1e293b; }
+
+.sports-white-card {
+  background: white;
+  border-radius: 1.5rem;
+  padding: 1.5rem;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+  margin-bottom: 2rem;
+}
+
+.card-header-title {
+  text-align: center;
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: #1e293b;
+  text-transform: uppercase;
+  margin-bottom: 0.25rem;
+}
+.card-header-sub {
+  text-align: center;
+  font-size: 0.85rem;
+  color: #64748b;
+  margin-bottom: 1.5rem;
+}
+
+/* Match Header visual */
+.match-hero-bg {
+  background: linear-gradient(135deg, #1e0636 0%, #3e0b6b 100%);
+  border-radius: 1rem 1rem 0 0;
+  padding: 1.5rem;
+  color: white;
+  position: relative;
+  overflow: hidden;
+  margin: -1.5rem -1.5rem 1.5rem -1.5rem;
+}
+
+.match-score-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 0;
+  background: white;
+  border-bottom: 1px solid #e2e8f0;
+  border-radius: 0 0 1rem 1rem;
+  margin: -1.5rem -1.5rem 1.5rem -1.5rem;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.02);
+}
+.match-team {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  flex: 1;
+}
+.match-team-logo { width: 50px; height: 50px; border-radius: 50%; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+.match-team-name { font-weight: 700; font-size: 0.85rem; }
+.match-vs { font-size: 1.5rem; font-weight: 900; color: #cbd5e1; }
+
+.purple-container {
+  background: #2a044a;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  color: white;
+  margin-top: 1.5rem;
+}
+
+.purple-container h3 {
+  text-align: center;
+  color: #00e28a;
+  text-transform: uppercase;
+  font-weight: 800;
+  margin: 0 0 1rem 0;
+}
+
+/* AI Meme Sub-Component */
+.meme-options-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+.meme-option-btn {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 0.75rem;
+  padding: 1rem;
+  color: white;
+  font-weight: 600;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.meme-option-btn:hover { background: rgba(255,255,255,0.1); }
+.meme-option-btn.active {
+  background: #00e28a;
+  color: #1e0636;
+  border-color: #00e28a;
+}
+
+.generate-meme-action {
+  background: #00e28a;
+  color: #1e0636;
+  width: 100%;
+  padding: 1rem;
+  border-radius: 99px;
+  border: none;
+  font-weight: 800;
+  font-size: 1.1rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+.generate-meme-action:hover { opacity: 0.9; }
+
+.meme-result-canvas {
+  margin-top: 1.5rem;
+  border-radius: 1rem;
+  overflow: hidden;
+  position: relative;
+  border: 2px solid rgba(255,255,255,0.1);
+  min-height: 250px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.meme-caption-overlay {
+  position: absolute;
+  width: 100%;
+  text-align: center;
+  padding: 0 1rem;
+  font-family: 'Impact', sans-serif;
+  text-transform: uppercase;
+  color: white;
+  text-shadow: 2px 2px 0 #000, -2px -2px 0 #000, 2px -2px 0 #000, -2px 2px 0 #000;
+  font-size: 2rem;
+  letter-spacing: 1px;
+}

@@ -1,0 +1,531 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap');
+
+.tarot-wrapper {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #01261d 0%, #001511 100%);
+  color: #e2e8f0;
+  font-family: 'Inter', sans-serif;
+  position: relative;
+  overflow-x: hidden;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+@keyframes pulseGlow {
+  0%   { box-shadow: 0 0 20px rgba(212,175,55,0.3); transform: scale(1); }
+  50%  { box-shadow: 0 0 40px rgba(212,175,55,0.6); transform: scale(1.02); }
+  100% { box-shadow: 0 0 20px rgba(212,175,55,0.3); transform: scale(1); }
+}
+
+
+.tarot-container {
+  max-width: 600px;
+  margin: 0 auto;
+  min-height: 100vh;
+  position: relative;
+  z-index: 10;
+  padding: 0;
+}
+
+/* Elegant Headings */
+.serif-heading {
+  font-family: 'Playfair Display', serif;
+  color: #d4af37;
+  font-weight: 600;
+  text-align: center;
+}
+
+.tarot-top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.5rem;
+  background: rgba(0, 21, 17, 0.8);
+  backdrop-filter: blur(8px);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.1);
+}
+
+.tarot-brand {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.35rem;
+  color: #d4af37;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 700;
+}
+
+.user-balance {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: rgba(212, 175, 55, 0.1);
+  padding: 0.25rem 0.75rem;
+  border-radius: 99px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #d4af37;
+  border: 1px solid rgba(212, 175, 55, 0.3);
+}
+
+/* Section Separators */
+.section-divider {
+  text-align: center;
+  margin: 3rem 0 2rem 0;
+  color: #d4af37;
+  font-size: 0.7rem;
+  letter-spacing: 4px;
+  opacity: 0.6;
+}
+
+/* Hero: Thông Điệp Hôm Nay */
+.hero-daily-message {
+  padding: 3rem 1.5rem 1rem 1.5rem;
+  text-align: center;
+}
+
+.hero-daily-message .serif-heading {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.hero-subtext {
+  font-size: 0.95rem;
+  color: #94a3b8;
+  margin-bottom: 2rem;
+}
+
+/* Starfield Background for the Icon */
+.hero-icon-container {
+  position: relative;
+  width: 250px;
+  height: 200px;
+  margin: 0 auto 2rem auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.starfield-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: 
+    radial-gradient(1px 1px at 20% 30%, #d4af37 100%, transparent),
+    radial-gradient(1.5px 1.5px at 10% 70%, #d4af37 100%, transparent),
+    radial-gradient(1px 1px at 80% 40%, rgba(212,175,55,0.7) 100%, transparent),
+    radial-gradient(2px 2px at 90% 80%, #d4af37 100%, transparent),
+    radial-gradient(1px 1px at 40% 10%, rgba(212,175,55,0.8) 100%, transparent),
+    radial-gradient(1px 1px at 60% 90%, #d4af37 100%, transparent);
+  background-size: 200px 200px;
+  opacity: 0.6;
+  animation: twinkle 4s ease-in-out infinite alternate;
+}
+
+@keyframes twinkle {
+  0% { opacity: 0.4; }
+  100% { opacity: 0.8; }
+}
+
+.mystical-triangle-icon {
+  position: relative;
+  z-index: 2;
+  color: #00e28a;
+  opacity: 0.9;
+  filter: drop-shadow(0 0 15px rgba(0, 226, 138, 0.4));
+  animation: pulse 3s infinite alternate;
+}
+
+@keyframes pulse {
+  0% { filter: drop-shadow(0 0 10px rgba(0, 226, 138, 0.2)); }
+  100% { filter: drop-shadow(0 0 25px rgba(0, 226, 138, 0.6)); }
+}
+
+/* Updated Action Button */
+.emerald-pill-btn {
+  background: rgba(0, 38, 29, 0.8);
+  border: 1px solid #00e28a;
+  color: #00e28a;
+  padding: 0.6rem 2rem;
+  border-radius: 99px;
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  font-size: 1.1rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: inset 0 0 15px rgba(0,226,138,0.2), 0 0 15px rgba(0,226,138,0.1);
+}
+
+.emerald-pill-btn:hover {
+  background: rgba(0, 226, 138, 0.15);
+  box-shadow: inset 0 0 20px rgba(0,226,138,0.4), 0 0 25px rgba(0,226,138,0.3);
+}
+
+.emerald-btn {
+  background: rgba(0, 226, 138, 0.05);
+  border: 1px solid #00e28a;
+  color: #00e28a;
+  padding: 0.75rem 2.5rem;
+  border-radius: 99px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.emerald-btn:hover {
+  background: rgba(0, 226, 138, 0.15);
+  box-shadow: 0 0 15px rgba(0, 226, 138, 0.2);
+}
+
+.gold-btn {
+  background: linear-gradient(90deg, #c5a059 0%, #dfc384 50%, #c5a059 100%);
+  color: #001511;
+  border: none;
+  padding: 0.8rem 2rem;
+  border-radius: 8px;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  width: 100%;
+  box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+}
+
+/* Secondary Feature: Destiny Card */
+.destiny-card-section {
+  padding: 1.5rem;
+}
+
+.destiny-layout {
+  display: grid;
+  grid-template-columns: 100px 1fr;
+  gap: 1.5rem;
+  align-items: center;
+  background: rgba(0, 38, 29, 0.3);
+  padding: 1.5rem;
+  border-radius: 12px;
+  border: 1px solid rgba(212, 175, 55, 0.1);
+  margin-top: 1.5rem;
+}
+
+.destiny-glowing-card {
+  width: 100px;
+  height: 140px;
+  background: linear-gradient(135deg, #10002b 0%, #3c096c 100%);
+  border: 2px solid #00e28a;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3rem;
+  color: #d4af37;
+  box-shadow: 0 0 20px rgba(0, 226, 138, 0.3);
+}
+
+.destiny-info-item {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.destiny-info-item h4 {
+  color: #d4af37;
+  font-family: 'Playfair Display', serif;
+  font-size: 0.95rem;
+  margin-bottom: 0.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.destiny-info-item h4::before, .destiny-info-item h4::after {
+  content: "✦";
+  font-size: 0.6rem;
+}
+
+.destiny-info-item p {
+  font-size: 0.8rem;
+  color: #cbd5e1;
+}
+
+.destiny-footer-stats {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+  font-size: 0.8rem;
+  color: #d4af37;
+}
+
+/* Trải bài nhanh (3 columns) */
+.quick-spread-section {
+  padding: 0 1.5rem;
+}
+
+.quick-spread-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.quick-spread-card {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 1rem;
+  border-radius: 12px;
+  text-align: center;
+  color: #01261d;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.quick-spread-card img {
+  width: 40px;
+  height: 40px;
+  margin-bottom: 0.5rem;
+}
+
+.quick-spread-card h4 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+}
+
+.quick-btn {
+  background: #00e28a;
+  color: #01261d;
+  border: none;
+  font-weight: 800;
+  padding: 0.4rem 1rem;
+  border-radius: 4px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
+  font-size: 0.85rem;
+}
+
+/* Tư vấn theo yêu cầu (List format) */
+.consultation-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 0 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.consult-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(0, 38, 29, 0.4);
+  border: 1px solid rgba(0, 226, 138, 0.2);
+  padding: 1rem;
+  border-radius: 12px;
+}
+
+.consult-info {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.consult-icon {
+  color: #00e28a;
+}
+
+.consult-info h4 {
+  color: #e2e8f0;
+  font-size: 0.95rem;
+  margin-bottom: 0.2rem;
+  font-weight: 600;
+}
+
+.consult-info p {
+  color: #94a3b8;
+  font-size: 0.75rem;
+}
+
+/* Năm 2026 Prediction Box */
+.prediction-box-2026 {
+  margin: 0 1.5rem 3rem 1.5rem;
+  background: rgba(0, 38, 29, 0.4);
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  border-radius: 12px;
+  padding: 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.prediction-box-2026 h3 {
+  color: #d4af37;
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.prediction-box-2026 p {
+  color: #cbd5e1;
+  font-size: 0.85rem;
+  max-width: 200px;
+  line-height: 1.5;
+  margin-bottom: 1rem;
+}
+
+/* Revealed Daily Message Customization */
+.revealed-daily-wrapper {
+  background: radial-gradient(circle at center, #01372a 0%, #011812 100%);
+  min-height: 100vh;
+  padding: 2.5rem 1.5rem;
+}
+
+.tarot-single-card-reveal {
+  width: 280px;
+  height: 450px;
+  margin: 2rem auto;
+  border-radius: 12px;
+  box-shadow: 0 0 60px rgba(0, 226, 138, 0.4), inset 0 0 10px rgba(255, 255, 255, 0.1);
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  border: 1px solid rgba(212, 175, 55, 0.3);
+}
+
+.reveal-card-title {
+  text-align: center;
+  margin: 1.5rem 0 1rem 0;
+  font-family: 'Playfair Display', serif;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #d4af37;
+  letter-spacing: 1.5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.reveal-card-title::before, .reveal-card-title::after {
+  content: '✦';
+  font-size: 0.9rem;
+  color: #d4af37;
+  opacity: 0.8;
+}
+
+.reveal-card-title .decorative-lines {
+  letter-spacing: 2px;
+  opacity: 0.5;
+  font-size: 0.8rem;
+}
+
+.card-orientation {
+  border: 1px solid #00e28a;
+  color: #00e28a;
+  padding: 0.15rem 1.2rem;
+  border-radius: 99px;
+  font-size: 0.75rem;
+  width: fit-content;
+  margin: 0 auto 2rem auto;
+  background: rgba(0, 60, 40, 0.4);
+}
+
+.reveal-main-quote {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.6rem;
+  text-align: center;
+  color: #f8fafc;
+  margin: 0 auto 2.5rem;
+  line-height: 1.4;
+  font-weight: 400;
+  max-width: 90%;
+}
+
+.digesty-watermark {
+  color: #94a3b8;
+  font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  opacity: 0.6;
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 2rem;
+}
+
+.digesty-watermark span {
+  font-size: 0.6rem;
+}
+
+.reveal-insight-grid {
+  border-top: 1px solid rgba(212, 175, 55, 0.3);
+  padding-top: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.8rem;
+  text-align: left;
+}
+
+.insight-section {
+  display: flex;
+  flex-direction: column;
+}
+
+.insight-section h5 {
+  color: #ffffff;
+  font-family: 'Inter', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 0.6rem;
+}
+
+.insight-section p {
+  color: #e2e8f0;
+  font-size: 1.05rem;
+  line-height: 1.5;
+  margin: 0;
+  font-weight: 400;
+}
+
+.emerald-bottom-sheet {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 600px;
+  background: linear-gradient(180deg, #013a2c 0%, #001511 100%);
+  border-top-left-radius: 24px;
+  border-top-right-radius: 24px;
+  border-top: 1px solid #00e28a;
+  padding: 2rem 1.5rem;
+  box-shadow: 0 -10px 40px rgba(0,0,0,0.5);
+  z-index: 200;
+  animation: slideUpEmerald 0.4s ease-out;
+}
+
+@keyframes slideUpEmerald {
+  from { transform: translate(-50%, 100%); }
+  to { transform: translate(-50%, 0); }
+}

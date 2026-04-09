@@ -1,0 +1,244 @@
+/* SportsMatchDetail.css */
+
+.sports-match-detail-wrapper {
+  background: linear-gradient(135deg, #1bfcc3 0%, #00e28a 50%, #00b368 100%);
+  min-height: 100vh;
+  padding-bottom: 4rem;
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+/* Reusing header from Dashboard */
+.sports-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: #1e0636;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+.header-brand-logo {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: -1px;
+  cursor: pointer;
+}
+
+.sports-match-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.match-header-scores {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  color: #1e0636;
+}
+
+.team-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.team-logo-circle {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  background-size: cover;
+  background-position: center;
+}
+
+.team-name-lg {
+  font-size: 1.25rem;
+  font-weight: 800;
+}
+
+.match-info-center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.time-badge {
+  background: #1e0636;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 99px;
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+
+.match-meta-text {
+  font-size: 0.85rem;
+  font-weight: 600;
+  opacity: 0.8;
+  text-align: center;
+}
+
+/* Card System */
+.detail-white-card {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  border-radius: 1rem;
+  padding: 1.5rem;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+  overflow: hidden;
+}
+
+.nav-tabs {
+  display: flex;
+  background: #f1f5f9;
+  border-radius: 99px;
+  padding: 0.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.nav-tab-btn {
+  flex: 1;
+  text-align: center;
+  padding: 0.75rem 0;
+  font-size: 0.85rem;
+  font-weight: 700;
+  border-radius: 99px;
+  border: none;
+  background: transparent;
+  color: #64748b;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.nav-tab-btn.active {
+  background: #1e0636;
+  color: white;
+}
+
+.purple-container {
+  background: #2a044a;
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  color: white;
+}
+
+.purple-container h3 {
+  text-align: center;
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: #00e28a;
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+}
+
+/* Forms */
+.prediction-form-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.form-label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #94a3b8;
+  text-transform: uppercase;
+}
+
+.score-inputs {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+}
+
+.score-input {
+  width: 60px;
+  height: 60px;
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: 800;
+  background: #1e0636;
+  border: 1px solid rgba(255,255,255,0.2);
+  color: white;
+  border-radius: 0.5rem;
+}
+
+.form-select {
+  padding: 0.75rem 1rem;
+  background: #1e0636;
+  border: 1px solid rgba(255,255,255,0.2);
+  color: white;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  width: 100%;
+}
+
+/* Quick Stats */
+.quick-stats-section {
+  margin-top: 2rem;
+  border-top: 1px solid #e2e8f0;
+  padding-top: 1.5rem;
+}
+
+.quick-stats-title {
+  text-align: center;
+  font-weight: 800;
+  color: #1e293b;
+  margin-bottom: 1.5rem;
+}
+
+.stat-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.stat-bubbles {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.bubble {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.6rem;
+  font-weight: 800;
+  color: white;
+}
+
+.bg-w { background: #10b981; }
+.bg-d { background: #94a3b8; }
+.bg-l { background: #ef4444; }
+
+.h2h-circle {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #94a3b8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 0.8rem;
+  font-weight: 800;
+}

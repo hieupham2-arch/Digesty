@@ -1,0 +1,296 @@
+.slangsty-container {
+  display: flex;
+  flex-direction: column;
+  min-height: calc(100vh - 60px); /* Account for navbar */
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  font-family: var(--font-family);
+  overflow-x: hidden;
+}
+
+.slangsty-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 2rem;
+  border-bottom: 1px solid var(--border-color);
+  background: var(--card-bg);
+  position: sticky;
+  top: 60px; /* Offset for navbar */
+  z-index: 40;
+}
+
+.slangsty-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--accent-red);
+  cursor: pointer;
+}
+
+.slangsty-nav {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.slangsty-nav-btn {
+  background: transparent;
+  color: var(--text-muted);
+  font-weight: 600;
+  padding: 0.5rem 1.25rem;
+  border-radius: var(--radius-xl);
+  transition: all 0.2s;
+  font-size: 0.875rem;
+}
+
+.slangsty-nav-btn:hover {
+  background: var(--bg-color);
+  color: var(--text-main);
+}
+
+.slangsty-nav-btn.active {
+  background: #fef2f2;
+  color: var(--accent-red);
+}
+
+.slangsty-hero {
+  padding: 4rem 2rem;
+  text-align: center;
+  background: linear-gradient(180deg, #fef2f2 0%, var(--bg-color) 100%);
+}
+
+.slangsty-hero h1 {
+  font-size: 3rem;
+  font-weight: 900;
+  margin-bottom: 1rem;
+  color: var(--text-main);
+}
+
+.slangsty-hero p {
+  color: var(--text-muted);
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin: 0 auto 2.5rem;
+}
+
+.slangsty-search-bar {
+  max-width: 600px;
+  margin: 0 auto;
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.slangsty-search-input {
+  width: 100%;
+  padding: 1rem 1.25rem 1rem 3rem;
+  border-radius: 99px;
+  border: 1px solid var(--border-color);
+  background: var(--card-bg);
+  color: var(--text-main);
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.2s;
+  box-shadow: var(--shadow-sm);
+}
+
+.slangsty-search-input:focus {
+  border-color: var(--accent-red);
+  box-shadow: 0 0 0 2px rgba(220, 38, 38, 0.1);
+}
+
+.slangsty-search-icon {
+  position: absolute;
+  left: 1.25rem;
+  color: var(--text-muted);
+}
+
+.slangsty-main-content {
+  flex: 1;
+  max-width: 800px;
+  margin: 0 auto;
+  width: 100%;
+  padding: 0 2rem 4rem;
+}
+
+.slangsty-section-title {
+  font-size: 1.25rem;
+  color: var(--text-main);
+  font-weight: 700;
+  margin: 2rem 0 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.slang-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  transition: transform 0.2s, box-shadow 0.2s;
+  box-shadow: var(--shadow-sm);
+}
+
+.slang-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.slang-word-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 0.75rem;
+}
+
+.slang-word {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--text-main);
+  margin: 0;
+}
+
+.slang-tags {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-top: 0.5rem;
+}
+
+.slang-tag {
+  background: #f1f5f9;
+  color: var(--text-muted);
+  padding: 0.25rem 0.6rem;
+  border-radius: var(--radius-md);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.slang-definition {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text-main);
+  margin-bottom: 1rem;
+}
+
+.slang-example {
+  background: var(--bg-color);
+  border-left: 3px solid var(--accent-red);
+  padding: 0.875rem 1rem;
+  border-radius: 0 var(--radius-md) var(--radius-md) 0;
+  font-style: italic;
+  color: var(--text-muted);
+  margin-bottom: 1.25rem;
+  font-size: 0.95rem;
+}
+
+.slang-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid var(--border-color);
+  padding-top: 1rem;
+}
+
+.vote-group {
+  display: flex;
+  gap: 1rem;
+}
+
+.vote-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.375rem;
+  color: var(--text-muted);
+  font-weight: 600;
+  font-size: 0.9rem;
+  padding: 0.375rem 0.5rem;
+  border-radius: var(--radius-md);
+}
+
+.vote-btn:hover {
+  background: var(--bg-color);
+  color: var(--text-main);
+}
+
+.vote-btn.upvote:hover { color: #16a34a; }
+.vote-btn.downvote:hover { color: #dc2626; }
+
+.action-tools {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.tool-btn {
+  background: var(--bg-color);
+  color: var(--text-main);
+  border: 1px solid var(--border-color);
+  padding: 0.375rem 1rem;
+  border-radius: 99px;
+  font-weight: 500;
+  font-size: 0.875rem;
+  display: flex;
+  align-items: center;
+  gap: 0.375rem;
+}
+
+.tool-btn:hover {
+  background: #f1f5f9;
+}
+
+.tool-btn-primary {
+  background: var(--accent-red);
+  color: white;
+  border: none;
+}
+
+.tool-btn-primary:hover {
+  background: var(--accent-red-hover);
+}
+
+/* Meme Modal */
+.meme-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.4);
+  backdrop-filter: blur(4px);
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.meme-modal {
+  background: var(--card-bg);
+  border-radius: var(--radius-xl);
+  padding: 1.5rem;
+  width: 90%;
+  max-width: 450px;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.meme-image-preview {
+  width: 100%;
+  height: 250px;
+  background: linear-gradient(135deg, #fef2f2, #fee2e2);
+  border: 1px dashed var(--accent-red);
+  border-radius: var(--radius-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent-red);
+  font-family: inherit;
+  font-weight: 800;
+  font-size: 2rem;
+  text-transform: uppercase;
+  padding: 2rem;
+  text-align: center;
+  word-break: break-word;
+}

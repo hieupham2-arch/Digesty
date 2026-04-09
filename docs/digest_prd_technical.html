@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<style>
+  body { font-family: 'Segoe UI', Arial, sans-serif; line-height: 1.6; color: #333; max-width: 900px; margin: auto; padding: 40px; }
+  h1 { color: #1e1b4b; border-bottom: 3px solid #7c3aed; padding-bottom: 10px; margin-bottom: 30px; }
+  h2 { color: #1e1b4b; margin-top: 40px; border-bottom: 1px solid #e2e8f0; padding-bottom: 5px; }
+  h3 { color: #7c3aed; margin-top: 30px; }
+  table { border-collapse: collapse; width: 100%; margin: 20px 0; background-color: #fff; }
+  th, td { border: 1px solid #e2e8f0; padding: 12px; text-align: left; }
+  th { background-color: #f8fafc; font-weight: bold; }
+  pre { background: #f1f5f9; padding: 20px; border-radius: 8px; overflow-x: auto; font-family: 'Consolas', monospace; font-size: 0.9em; border: 1px solid #e2e8f0; white-space: pre-wrap; }
+  hr { border: 0; border-top: 1px solid #e2e8f0; margin: 40px 0; }
+</style>
+</head>
+<body>
+<h1>PRD: Digesty Digest (Technical)</h1>
+<p><strong>Cập nhật:</strong> 30/03/2026</p>
+
+<h2>1. Epic 1 — Digest & Source Management</h2>
+<pre>
+Scenario: Add a valid public URL
+  Given I am on the Digesty page
+  When I paste "https://example.com/article"
+  Then the system fetches and extracts text, shows Source Card in < 3s.
+</pre>
+
+<h2>2. Epic 2 — Core Chat</h2>
+<h3>US-04: Multi-Source Q&A</h3>
+<h3>US-05: AI Citations & Source Traceability</h3>
+
+<h2>3. Epic 3 — Studio</h2>
+<h3>US-06: Generate MindMap</h3>
+<h3>US-07: Generate Quiz</h3>
+
+<h2>4. Epic 4 — Auth & Tier Enforcement</h2>
+<h3>US-10: Guest Paywall Enforcement</h3>
+
+<h2>5. Epic 5 — Marketing & Conversion (Sneak Peek)</h2>
+<h3>Home Teaser Interaction Flow (US-11 & US-12)</h3>
+<pre>
+Scenario: successful URL Teaser at Home
+  Then the Loading state begins with 4 visual steps: Extraction -> Vector -> AI -> Done.
+</pre>
+<pre>
+Scenario: Deep Dive Handover
+  When I click "Bắt đầu phân tích sâu →"
+  Then the system saves to localStorage, navigates to "/digest", and auto-adds source.
+</pre>
+
+</body>
+</html>
